@@ -1,44 +1,9 @@
 {
   "username": "nikhilmeshram2006",
   "created_date": "2026-01-09",
-  "fetched_at": "2026-11-28T15:34:08.547163+00:00",
+  "fetched_at": "2026-11-29T15:36:15.175700+00:00",
   "source": "https://github.com/users/nikhilmeshram2006/contributions",
   "contributions": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1697,7 +1662,7 @@
     {
       "date": "2026-10-27",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-28",
@@ -1742,7 +1707,7 @@
     {
       "date": "2026-11-05",
       "count": 5,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-06",
@@ -1856,9 +1821,14 @@
     },
     {
       "date": "2026-11-28",
-      "count": 19,
+      "count": 23,
       "level": 4
+    },
+    {
+      "date": "2026-11-29",
+      "count": 2,
+      "level": 1
     }
   ],
-  "total": 244
+  "total": 250
 }
